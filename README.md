@@ -51,8 +51,8 @@ conecta-controle --estado     # só mostra como o controle está
 4. Espera o controle piscar. Só então apaga o pareamento antigo, e só o dele.
 5. Pareia, marca como confiável, conecta e confere se os botões apareceram e se a conexão dura.
 
-Testado com um DualShock 4 no Linux Mint 22.3. O DualSense (PS5) deve funcionar do mesmo jeito
-(nele o botão é **Create + PS**), mas ainda não foi testado.
+Testado no Linux Mint 22.3 com um DualShock 4 (PS4) e um DualSense (PS5). No do PS5, o botão é
+**Create + PS**. Depois de pareado, basta apertar **PS** para o controle voltar ao PC.
 
 ## Testes
 
